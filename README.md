@@ -24,6 +24,10 @@ This configuration explicitly enables both disk and memory caching, allowing Fir
 
 The goal is to reduce unnecessary network requests and repeated downloads of resources such as scripts, stylesheets, images, and other website assets. By making greater use of locally cached content, Firefox can avoid some of the work associated with repeatedly retrieving and processing the same resources.
 
+**The rationale:** Modern browsers can benefit from making effective use of available local storage. Rather than continually retrieving resources that are already cached and still valid, Firefox can reuse locally stored content. This can reduce network activity, unnecessary data transfers, and associated processing overhead.
+
+This is an intentional departure from the upstream Betterfox configuration and reflects a preference for making Firefox more efficient through local resource reuse.
+
 Other Key adjustments (original to Betterfox) include:
 
 - Explicitly enables persistent disk caching.
@@ -32,10 +36,6 @@ Other Key adjustments (original to Betterfox) include:
 - Adjusts maximum memory cache entry size.
 - Enables media caching during private browsing sessions.
 - Increases the media memory cache allocation.
-
-**The rationale:** Modern browsers can benefit from making effective use of available local storage. Rather than continually retrieving resources that are already cached and still valid, Firefox can reuse locally stored content. This can reduce network activity, unnecessary data transfers, and associated processing overhead.
-
-This is an intentional departure from the upstream Betterfox configuration and reflects a preference for making Firefox more efficient through local resource reuse.
 
 ### Privacy & Security
 - Enables Firefox's Strict Enhanced Tracking Protection.
